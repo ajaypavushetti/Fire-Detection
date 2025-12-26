@@ -1,0 +1,23 @@
+# Ignore large folders
+Dataset/
+testing/
+Bg_img/
+FIRE/
+NORMAL/
+
+# Model files
+*.pkl
+*.h5
+*.pt
+*.npy
+
+# Media
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.mp4
+*.avi
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
